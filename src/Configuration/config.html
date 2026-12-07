@@ -1,20 +1,16 @@
 <!---->
 <!---->
-<!-- Telegram Notifications - plugin settings page (Emby 4.10+ plugin page).
-     Superset of the original telegramnotificationeditorjs page: 名称 / Bot Token /
-     Chat ID / 获取 Chat-ID / 停用海报 / 停用简介 / 保存 / 测试 / 完整通知编辑器入口.
-     NOTE: no h1/h2 on purpose - Emby renders the page header itself. -->
+<!-- Telegram Notifications 插件设置页（Emby 4.10+）。 -->
+                                                             <div id="telegramConfigurationPage" data-role="page" class="type-interior pluginConfigurationPage" data-require="emby-button,emby-input,emby-checkbox,emby-select" data-controller="__plugin/telegramjs" style="overflow-y:auto">
 
-<div id="telegramConfigurationPage" data-role="page" class="type-interior pluginConfigurationPage" data-require="emby-button,emby-input,emby-checkbox,emby-select" data-controller="__plugin/telegramjs">
-
-    <div style="margin:4em 2em 0 2em;">
+    <div style="margin:1.5em 2em 0 2em">
         <div class="fieldDescription">
             这里是服务器级默认值：Bot Token / Chat ID / 海报开关 / 代理。
             每条通知的「名称」和「事件订阅」在通知编辑器里改，点下面的按钮打开。
         </div>
     </div>
 
-    <form class="auto-center" style="margin-top:1.5em; margin-left:2em; margin-right:2em; max-width:40em;">
+    <form class="auto-center" style="margin-top:.5em; margin-left:2em; margin-right:2em; max-width:40em;">
 
         <div class="readOnlyContent auto-center" style="margin:0 0 1.5em 0;">
             <button is="emby-button" type="button" class="raised block btnOpenEntryEditor">
@@ -69,31 +65,33 @@
             <div class="fieldDescription">国内网络直连 api.telegram.org 一般不通，填本地或局域网代理即可。HTTP/HTTPS 代理对 https 目标走 CONNECT 隧道。</div>
         </div>
 
-        <div class="inputContainer">
+        <div class="inputContainer" style="margin-bottom:8px">
             <input is="emby-input" type="text" class="txtProxyHost" label="代理地址" autocomplete="off" />
-            <div class="fieldDescription">IP 或域名，例如 10.0.0.115；带不带 http:// 都行</div>
+            <div class="fieldDescription" style="margin:4px 0 0 0">IP 或域名，例如 10.0.0.115；带不带 http:// 都行</div>
         </div>
 
-        <div class="inputContainer">
+        <div class="inputContainer" style="margin-bottom:8px">
             <input is="emby-input" type="number" class="txtProxyPort" label="代理端口" min="1" max="65535" />
-            <div class="fieldDescription">例如 7890</div>
+            <div class="fieldDescription" style="margin:4px 0 0 0">例如 7890</div>
         </div>
 
-        <div class="inputContainer">
+        <div class="inputContainer" style="margin-bottom:8px">
             <input is="emby-input" type="text" class="txtProxyUser" label="代理用户名（可选）" autocomplete="off" />
         </div>
 
-        <div class="inputContainer">
+        <div class="inputContainer" style="margin-bottom:8px">
             <input is="emby-input" type="password" class="txtProxyPass" label="代理密码（可选）" autocomplete="off" />
         </div>
 
-        <div class="readOnlyContent auto-center" style="margin-top:2em;">
+        <div class="readOnlyContent auto-center" style="margin-top:1em;">
             <button is="emby-button" type="submit" class="raised button-submit block"><span>保存</span></button>
         </div>
 
-        <div class="readOnlyContent auto-center" style="margin-top:1em;">
+        <div class="readOnlyContent auto-center" style="margin-top:.6em;">
             <button is="emby-button" type="button" class="raised block btnTestTelegram"><span>用上面的 Token / Chat ID 发送测试消息</span></button>
         </div>
+
+        <div style="height:5em"></div>
 
     </form>
 

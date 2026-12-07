@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-VERSION="1.4.9.0"
+VERSION="1.4.10.0"
 
 dotnet build -c Release
 
